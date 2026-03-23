@@ -926,7 +926,7 @@ const RAW_RUNTIME_STATE =
           ["hasown", "npm:2.0.0"],\
           ["is-core-module", "npm:2.13.1"],\
           ["is-glob", "npm:4.0.3"],\
-          ["minimatch", "npm:3.1.2"],\
+          ["minimatch", "npm:3.1.5"],\
           ["object.fromentries", "npm:2.0.7"],\
           ["object.groupby", "npm:1.0.1"],\
           ["object.values", "npm:1.1.7"],\
@@ -983,7 +983,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-utils", "virtual:6f0db9da3cdaf6951c5a182815f29395fd12c061fc6ca989acfb8c65990d597ade906768b3b5e9454471c8f0119066c25ddab23f086525ba26b5dfada94652f3#npm:3.0.0"],\
           ["ignore", "npm:5.2.4"],\
           ["is-core-module", "npm:2.13.1"],\
-          ["minimatch", "npm:3.1.2"],\
+          ["minimatch", "npm:3.1.5"],\
           ["resolve", "patch:resolve@npm%3A1.22.8#optional!builtin<compat/resolve>::version=1.22.8&hash=c3c19d"],\
           ["semver", "npm:7.5.4"]\
         ],\
@@ -1712,10 +1712,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["minimatch", [\
-      ["npm:3.1.2", {\
-        "packageLocation": "../../.yarn/berry/cache/minimatch-npm-3.1.2-9405269906-10c0.zip/node_modules/minimatch/",\
+      ["npm:3.1.5", {\
+        "packageLocation": "../../.yarn/berry/cache/minimatch-npm-3.1.5-86958baf50-10c0.zip/node_modules/minimatch/",\
         "packageDependencies": [\
-          ["minimatch", "npm:3.1.2"],\
+          ["minimatch", "npm:3.1.5"],\
           ["brace-expansion", "npm:1.1.11"]\
         ],\
         "linkType": "HARD"\
